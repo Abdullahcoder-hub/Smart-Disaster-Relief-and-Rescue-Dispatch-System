@@ -1,0 +1,76 @@
+=================================================================
+       SMART DISASTER RESPONSE SYSTEM (SDRS) AUDIT REPORT        
+=================================================================
+Generated At: 2026-12-23 11:28:27
+
+--- ALERT SUMMARY ---
+Total Alerts       : 65
+Verified Alerts    : 57
+Suspicious Alerts  : 0
+Rejected Alerts    : 0
+
+--- MISSION SUMMARY ---
+Total Missions     : 43
+Completed Missions : 28
+Missions On Hold  : 0
+Cancelled Missions : 15
+Civilians Rescued  : 13511
+Injured Transported: 2424
+Mission Fuel Used  : 34763.40 L
+Central Fuel Used  : 34815.80 L
+
+--- REMAINING INVENTORY ---
+Fuel: 382913.2/500000.0 L | Food: 50785/100000 | MedKits: 10068/30000 | Tents: 1190/2000 | Equipment: 999/1000
+
+--- HOSPITALS & SHELTERS USED ---
+Hospitals Used: None
+Shelters Used : None
+
+--- BLACKLISTED REPORTERS ---
+  * REP-104 | Phone: 0321****999 | Trust: 0.00 | Status: BLACKLISTED | Reports: 1
+
+--- MISSION DETAILS ---
+  - MSN-101 | Zone: N/A | Unit: BOAT-02 | Status: COMPLETED | Trips: 3 | Rescued: 30 | Injured: 6 | Fuel: 151.2 L | Routing: [T1 Hosp: 2 ICU->HOSP-02; 4 GENERAL->HOSP-02] [T1 Shelter: 6->SHL-02] [T2 Shelter: 12->SHL-02] [T3 Shelter: 6->SHL-02]
+  - MSN-102 | Zone: N/A | Unit: USAR-01 | Status: COMPLETED | Trips: 2 | Rescued: 28 | Injured: 12 | Fuel: 111.0 L | Routing: [T1 Hosp: 4 ICU->HOSP-03; 1 ICU->HOSP-02; 7 GENERAL->HOSP-03] [T1 Shelter: 2->SHL-03] [T2 Shelter: 14->SHL-03]
+  - MSN-103 | Zone: N/A | Unit: BOAT-02 | Status: COMPLETED | Trips: 3 | Rescued: 30 | Injured: 6 | Fuel: 151.2 L | Routing: [T1 Hosp: 2 ICU->HOSP-02; 4 GENERAL->HOSP-02] [T1 Shelter: 6->SHL-02] [T2 Shelter: 12->SHL-02] [T3 Shelter: 6->SHL-02]
+  - MSN-104 | Zone: N/A | Unit: MED-01 | Status: COMPLETED | Trips: 3 | Rescued: 18 | Injured: 5 | Fuel: 86.4 L | Routing: [T1 Hosp: 2 ICU->HOSP-02; 3 GENERAL->HOSP-02] [T1 Shelter: 1->SHL-02] [T2 Shelter: 6->SHL-02] [T3 Shelter: 6->SHL-02]
+  - MSN-105 | Zone: N/A | Unit: BOAT-01 | Status: COMPLETED | Trips: 3 | Rescued: 45 | Injured: 8 | Fuel: 135.0 L | Routing: [T1 Hosp: 3 ICU->HOSP-02; 5 GENERAL->HOSP-02] [T1 Shelter: 4->SHL-02; 3->SHL-01] [T2 Shelter: 15->SHL-01] [T3 Shelter: 15->SHL-01]
+  - MSN-106 | Zone: N/A | Unit: USAR-01 | Status: COMPLETED | Trips: 2 | Rescued: 22 | Injured: 12 | Fuel: 48.0 L | Routing: [T1 Hosp: 6 ICU->HOSP-01; 6 GENERAL->HOSP-01] [T1 Shelter: 2->SHL-01] [T2 Shelter: 8->SHL-01]
+  - MSN-107 | Zone: N/A | Unit: MED-01 | Status: COMPLETED | Trips: 3 | Rescued: 18 | Injured: 5 | Fuel: 86.4 L | Routing: [T1 Hosp: 2 ICU->HOSP-02; 3 GENERAL->HOSP-02] [T1 Shelter: 1->SHL-03] [T2 Shelter: 6->SHL-03] [T3 Shelter: 6->SHL-03]
+  - MSN-108 | Zone: N/A | Unit: USAR-01 | Status: COMPLETED | Trips: 2 | Rescued: 16 | Injured: 10 | Fuel: 66.0 L | Routing: [T1 Hosp: 4 ICU->HOSP-01; 2 ICU->HOSP-02; 4 GENERAL->HOSP-01] [T1 Shelter: 4->SHL-01] [T2 Shelter: 2->SHL-01]
+  - MSN-109 | Zone: N/A | Unit: USAR-01 | Status: COMPLETED | Trips: 2 | Rescued: 28 | Injured: 12 | Fuel: 111.0 L | Routing: [T1 Hosp: 5 TRAUMA->HOSP-03; 7 GENERAL->HOSP-03] [T1 Shelter: 2->SHL-03] [T2 Shelter: 14->SHL-03]
+  - MSN-110 | Zone: N/A | Unit: BOAT-01 | Status: CANCELLED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 0.0 L | Routing: 
+  - MSN-111 | Zone: N/A | Unit: USAR-01 | Status: COMPLETED | Trips: 8 | Rescued: 100 | Injured: 55 | Fuel: 192.0 L | Routing: [T1 Hosp: 14 GENERAL->HOSP-01] [T2 Hosp: 14 GENERAL->HOSP-01] [T3 Hosp: 12 GENERAL->HOSP-01; 2 GENERAL->HOSP-02] [T4 Hosp: 13 GENERAL->HOSP-02] [T4 Shelter: 1->SHL-01] [T5 Shelter: 14->SHL-01] [T6 Shelter: 14->SHL-01] [T7 Shelter: 12->SHL-01; 2->SHL-03] [T8 Shelter: 2->SHL-03]
+  - MSN-112 | Zone: CITIZEN-b600f680-15d4-4c6a-8756-55439f9d92e7 | Unit: BOAT-01 | Status: COMPLETED | Trips: 4 | Rescued: 41 | Injured: 41 | Fuel: 108.0 L | Routing: [T1 Hosp: 15 TRAUMA->HOSP-01] [T2 Hosp: 15 TRAUMA->HOSP-02] [T3 Hosp: 10 TRAUMA->HOSP-02; 1 TRAUMA->HOSP-03] [T4 Hosp FULL] Halted: no hospital/shelter capacity available.
+  - MSN-113 | Zone: N/A | Unit: BOAT-01 | Status: CANCELLED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 0.0 L | Routing: 
+  - MSN-114 | Zone: CITIZEN-b600f680-15d4-4c6a-8756-55439f9d92e7 | Unit: BOAT-01 | Status: COMPLETED | Trips: 2 | Rescued: 11 | Injured: 0 | Fuel: 36.0 L | Routing: [T1 Hosp FULL] [T1 Shelter: 11->SHL-03] [T2 Hosp FULL] Halted: no hospital/shelter capacity available.
+  - MSN-115 | Zone: N/A | Unit: BOAT-02 | Status: COMPLETED | Trips: 4 | Rescued: 34 | Injured: 4 | Fuel: 151.2 L | Routing: [T1 Hosp: 4 GENERAL->HOSP-02] [T1 Shelter: 8->SHL-03] [T2 Hosp FULL] [T2 Shelter: 12->SHL-03] [T3 Hosp FULL] [T3 Shelter: 10->SHL-03] [T4 Hosp FULL] Halted: no hospital/shelter capacity available.
+  - MSN-116 | Zone: N/A | Unit: USAR-01 | Status: COMPLETED | Trips: 2 | Rescued: 4 | Injured: 4 | Fuel: 33.0 L | Routing: [T1 Hosp: 4 GENERAL->HOSP-01] [T1 Shelter FULL] [T2 Hosp FULL] [T2 Shelter FULL] Halted: no hospital/shelter capacity available.
+  - MSN-117 | Zone: N/A | Unit: BOAT-02 | Status: COMPLETED | Trips: 2 | Rescued: 4 | Injured: 4 | Fuel: 50.4 L | Routing: [T1 Hosp: 4 GENERAL->HOSP-02] [T1 Shelter FULL] [T2 Hosp FULL] [T2 Shelter FULL] Halted: no hospital/shelter capacity available.
+  - MSN-118 | Zone: CITIZEN-b600f680-15d4-4c6a-8756-55439f9d92e7 | Unit: BOAT-01 | Status: CANCELLED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 0.0 L | Routing: [T1 Hosp FULL] [T1 Shelter FULL] Halted: no hospital/shelter capacity available.
+  - MSN-119 | Zone: CITIZEN-b600f680-15d4-4c6a-8756-55439f9d92e7 | Unit: BOAT-01 | Status: CANCELLED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 0.0 L | Routing: [T1 Hosp FULL] [T1 Shelter FULL] Halted: no hospital/shelter capacity available.
+  - MSN-120 | Zone: CITIZEN-b600f680-15d4-4c6a-8756-55439f9d92e7 | Unit: BOAT-01 | Status: COMPLETED | Trips: 4 | Rescued: 39 | Injured: 0 | Fuel: 108.0 L | Routing: [T1 Hosp FULL] [T1 Shelter: 15->SHL-01] [T2 Hosp FULL] [T2 Shelter: 5->SHL-01; 10->SHL-02] [T3 Hosp FULL] [T3 Shelter: 9->SHL-02] [T4 Hosp FULL] Halted: no hospital/shelter capacity available.
+  - MSN-121 | Zone: CITIZEN-b600f680-15d4-4c6a-8756-55439f9d92e7 | Unit: BOAT-01 | Status: CANCELLED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 0.0 L | Routing: [T1 Hosp FULL] Halted: no hospital/shelter capacity available.
+  - MSN-122 | Zone: CITIZEN-b600f680-15d4-4c6a-8756-55439f9d92e7 | Unit: BOAT-01 | Status: CANCELLED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 0.0 L | Routing: [T1 Hosp FULL] Halted: no hospital/shelter capacity available.
+  - MSN-123 | Zone: CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885 | Unit: USAR-01 | Status: CANCELLED | Trips: 659 | Rescued: 9064 | Injured: 0 | Fuel: 19740.0 L | Routing: ON HOLD: Mission cannot complete yet. Increase hospital bed capacity by 500 ICU/trauma beds and 1392 general/trauma beds for CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885. The rescue team will automatically dispatch when the required resources and capacity are available.
+  - MSN-124 | Zone: ZONE_SIM_FLOOD | Unit: BOAT-02 | Status: CANCELLED | Trips: 5 | Rescued: 34 | Injured: 4 | Fuel: 201.6 L | Routing: ON HOLD: Mission cannot complete yet. Increase hospital bed capacity by 2 ICU/trauma beds for ZONE_SIM_FLOOD. The rescue team will automatically dispatch when the required resources and capacity are available.
+  - MSN-125 | Zone: CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885 | Unit: USAR-01 | Status: CANCELLED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 0.0 L | Routing: ON HOLD: Mission cannot complete yet. Increase hospital bed capacity by 500 ICU/trauma beds and 1392 general/trauma beds for CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885. The rescue team will automatically dispatch when the required resources and capacity are available.
+  - MSN-126 | Zone: CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885 | Unit: USAR-01 | Status: CANCELLED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 0.0 L | Routing: ON HOLD: Mission cannot complete yet. Increase hospital bed capacity by 500 ICU/trauma beds and 1392 general/trauma beds for CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885. The rescue team will automatically dispatch when the required resources and capacity are available.
+  - MSN-127 | Zone: CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885 | Unit: TRUCK-01 | Status: COMPLETED | Trips: 1 | Rescued: 0 | Injured: 0 | Fuel: 24.0 L | Routing: Delivered 40 food packs & 10 tents to CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885
+  - MSN-128 | Zone: CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885 | Unit: MED-01 | Status: CANCELLED | Trips: 23 | Rescued: 132 | Injured: 0 | Fuel: 396.0 L | Routing: ON HOLD: Mission cannot complete yet. Increase hospital bed capacity by 500 ICU/trauma beds and 1392 general/trauma beds for CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885. The rescue team will automatically dispatch when the required resources and capacity are available.
+  - MSN-129 | Zone: ZONE_SIM_FLOOD | Unit: BOAT-02 | Status: CANCELLED | Trips: 4 | Rescued: 34 | Injured: 4 | Fuel: 151.2 L | Routing: ON HOLD: Mission cannot complete yet. Increase hospital bed capacity by 2 ICU/trauma beds for ZONE_SIM_FLOOD. The rescue team will automatically dispatch when the required resources and capacity are available.
+  - MSN-130 | Zone: CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885 | Unit: HELI-01 | Status: CANCELLED | Trips: 68 | Rescued: 804 | Injured: 0 | Fuel: 6030.0 L | Routing: ON HOLD: Waiting for additional hospital, shelter, or response resources: [T68 Hosp FULL] Halted: no civilians could be transported. RESTOCK REQUIRED: hospital beds for injured patients.  / [T68 Hosp FULL] Halted: no civilians could be transported. RESTOCK REQUIRED: hospital beds for injured patients.
+  - MSN-131 | Zone: ZONE_SIM_EQ | Unit: USAR-01 | Status: CANCELLED | Trips: 4 | Rescued: 35 | Injured: 7 | Fuel: 166.5 L | Routing: ON HOLD: Mission cannot complete yet. Increase hospital bed capacity by 5 ICU/trauma beds for ZONE_SIM_EQ. The rescue team will automatically dispatch when the required resources and capacity are available.
+  - MSN-132 | Zone: CITIZEN-3e141228-c92a-4960-bec5-18791f2ec327 | Unit: USAR-01 | Status: CANCELLED | Trips: 37 | Rescued: 500 | Injured: 0 | Fuel: 1080.0 L | Routing: ON HOLD: Mission cannot complete yet. Increase hospital bed capacity by 32 ICU/trauma beds for CITIZEN-3e141228-c92a-4960-bec5-18791f2ec327. The rescue team will automatically dispatch when the required resources and capacity are available.
+  - MSN-133 | Zone: CITIZEN-b600f680-15d4-4c6a-8756-55439f9d92e7 | Unit: UNIT-5FFC8C6D | Status: COMPLETED | Trips: 2 | Rescued: 49 | Injured: 39 | Fuel: 72.0 L | Routing: [T2 Hosp: 39 ICU->CITY]
+  - MSN-134 | Zone: ZONE_SIM_EQ | Unit: USAR-01 | Status: COMPLETED | Trips: 3 | Rescued: 40 | Injured: 12 | Fuel: 166.5 L | Routing: [T1 Hosp: 5 ICU->CITY; 7 GENERAL->HOSP-03] [T1 Shelter: 2->FAROOQ] [T2 Shelter: 14->FAROOQ] [T3 Shelter: 12->FAROOQ]
+  - MSN-135 | Zone: ZONE_SIM_FLOOD | Unit: UNIT-5FFC8C6D | Status: COMPLETED | Trips: 1 | Rescued: 36 | Injured: 6 | Fuel: 50.4 L | Routing: [T1 Hosp: 2 ICU->CITY; 4 GENERAL->HOSP-02] [T1 Shelter: 30->FAROOQ]
+  - MSN-136 | Zone: ZONE_SIM_STM | Unit: MED-01 | Status: COMPLETED | Trips: 4 | Rescued: 23 | Injured: 5 | Fuel: 115.2 L | Routing: [T1 Hosp: 2 ICU->HOSP-03; 3 GENERAL->HOSP-02] [T1 Shelter: 1->10] [T2 Shelter: 6->10] [T3 Shelter: 6->10] [T4 Shelter: 5->10]
+  - MSN-137 | Zone: CITIZEN-38b85630-8865-47e5-a974-b9286a9aafb8 | Unit: UNIT-5FFC8C6D | Status: COMPLETED | Trips: 1 | Rescued: 130 | Injured: 80 | Fuel: 36.0 L | Routing: [T1 Hosp: 10 ICU->CITY; 49 GENERAL->HOSP-01; 21 GENERAL->CITY] [T1 Shelter: 50->10]
+  - MSN-138 | Zone: CITIZEN-68a05fca-29d3-45e9-a3ce-f58777ed8885 | Unit: USAR-01 | Status: COMPLETED | Trips: 151 | Rescued: 2000 | Injured: 2000 | Fuel: 4530.0 L | Routing: [T141 Hosp: 14 GENERAL->CITY1] [T142 Hosp: 14 GENERAL->CITY1] [T143 Hosp: 14 GENERAL->CITY1] [T144 Hosp: 14 GENERAL->CITY1] [T145 Hosp: 14 GENERAL->CITY1] [T146 Hosp: 14 GENERAL->CITY1] [T147 Hosp: 14 GENERAL->CITY1] [T148 Hosp: 14 GENERAL->CITY1] [T149 Hosp: 14 GENERAL->CITY1] [T150 Hosp: 14 GENERAL->CITY1] [T151 Hosp: 9 GENERAL->CITY1]
+  - MSN-139 | Zone: CITIZEN-3e141228-c92a-4960-bec5-18791f2ec327 | Unit: MED-01 | Status: COMPLETED | Trips: 9 | Rescued: 50 | Injured: 50 | Fuel: 162.0 L | Routing: [T1 Hosp: 6 ICU->CITY] [T2 Hosp: 6 ICU->CITY] [T3 Hosp: 6 ICU->CITY] [T4 Hosp: 6 ICU->CITY] [T5 Hosp: 6 ICU->CITY] [T6 Hosp: 2 ICU->CITY; 4 GENERAL->CITY1] [T7 Hosp: 6 GENERAL->CITY1] [T8 Hosp: 6 GENERAL->CITY1] [T9 Hosp: 2 GENERAL->CITY1]
+  - MSN-140 | Zone: ZONE_SIM_M1 | Unit: UNIT-5FFC8C6D | Status: COMPLETED | Trips: 1 | Rescued: 49 | Injured: 4 | Fuel: 43.2 L | Routing: [T1 Hosp: 1 ICU->CITY; 3 GENERAL->CITY1] [T1 Shelter: 45->10]
+  - MSN-141 | Zone: ZONE_SIM_M2 | Unit: USAR-01 | Status: COMPLETED | Trips: 2 | Rescued: 23 | Injured: 9 | Fuel: 54.0 L | Routing: [T1 Hosp: 6 ICU->CITY; 3 GENERAL->CITY1] [T1 Shelter: 5->10] [T2 Shelter: 9->10]
+  - MSN-142 | Zone: CITIZEN-f191bb25-ae4c-4ab8-8050-d5ec003d13a4 | Unit: USAR-01 | Status: COMPLETED | Trips: 2 | Rescued: 20 | Injured: 10 | Fuel: 60.0 L | Routing: [T1 Hosp: 5 ICU->CITY; 5 GENERAL->CITY1] [T1 Shelter: 4->10] [T2 Shelter: 6->10]
+  - MSN-143 | Zone: CITIZEN-f191bb25-ae4c-4ab8-8050-d5ec003d13a4 | Unit: USAR-01 | Status: COMPLETED | Trips: 2 | Rescued: 20 | Injured: 10 | Fuel: 60.0 L | Routing: [T1 Hosp: 10 GENERAL->CITY1] [T1 Shelter: 4->10] [T2 Shelter: 6->10]
+=================================================================

@@ -1,0 +1,2 @@
+# fuel|maxFuel|food|maxFood|med|maxMed|tents|maxTents|eq|maxEq|totFuel|totFood|totMed|totTents|totEq|minFuel|minFood|minMed|minTents|minEq
+382913.2|500000.0|50785|100000|10068|30000|1190|2000|999|1000|34815.8|10258|2428|10|10|1000.0|2000|600|40|20

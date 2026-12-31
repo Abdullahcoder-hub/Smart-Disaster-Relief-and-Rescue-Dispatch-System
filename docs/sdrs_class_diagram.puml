@@ -1,0 +1,267 @@
+@startuml SDRS_Class_Diagram
+skinparam classAttributeIconSize 0
+
+package com.sdrs.interfaces {
+  interface Prioritizable {
+    +calculateSeverityScore(): double
+    +compareTo(other: Prioritizable): int
+  }
+  interface Trackable {
+    +getCurrentStatus(): String
+    +getTelemetrySummary(): String
+  }
+  interface Reportable {
+    +toReportEntry(): String
+  }
+}
+
+package com.sdrs.model {
+  class DisasterZone implements Prioritizable, Reportable {
+    -zoneId: String
+    -zoneName: String
+    -disasterType: DisasterType
+    -terrainType: TerrainType
+    -weatherType: WeatherType
+    -trappedCount: int
+    -injuredCount: int
+    -criticalInjuryCount: int
+    -damageLevel: int
+    -waitingTime: int
+    -distanceFromBase: double
+    -zoneStatus: ZoneStatus
+    +calculateSeverityScore(): double
+    +applyRescuedCivilians(rescued: int, injuredTransported: int, criticalTransported: int): void
+    +updateCasualties(trapped: int, injured: int, critical: int): void
+  }
+
+  class Mission implements Reportable {
+    -missionId: String
+    -disasterZone: DisasterZone
+    -rescueUnit: RescueUnit
+    -missionStatus: MissionStatus
+    -rescuedCount: int
+    -transportedInjuredCount: int
+    -fuelConsumed: double
+    -tripNumber: int
+    +transitionTo(nextStatus: MissionStatus): void
+    +cancel(reason: String): void
+  }
+
+  class Hospital implements Reportable {
+    -hospitalId: String
+    -name: String
+    -location: String
+    -distanceFromBase: double
+    -generalBedsAvailable: int
+    -traumaBedsAvailable: int
+    -icuBedsAvailable: int
+    +allocateBeds(bedType: BedType, count: int): void
+    +rollbackBeds(bedType: BedType, count: int): void
+  }
+
+  class ReliefShelter implements Reportable {
+    -shelterId: String
+    -name: String
+    -location: String
+    -distanceFromBase: double
+    -totalCapacity: int
+    -occupiedCapacity: int
+    +allocateCapacity(count: int): void
+    +releaseCapacity(count: int): void
+  }
+
+  class BaseInventory implements Reportable {
+    -centralFuel: double
+    -foodRations: int
+    -medicalKits: int
+    -tents: int
+    -rescueEquipment: int
+    +consumeFuel(liters: double, reasonKey: String): void
+    +rollbackFuel(liters: double, reasonKey: String): void
+    +getLowStockWarnings(): List<String>
+  }
+
+  class ReporterProfile implements Reportable {
+    -reporterId: String
+    -phoneNumber: String
+    -trustScore: double
+    -reporterStatus: ReporterStatus
+    -votedEvents: Set<String>
+    +adjustTrustScore(delta: double): void
+    +registerVoteForZone(zoneId: String): boolean
+    +isBlacklisted(): boolean
+  }
+}
+
+package com.sdrs.fleet {
+  abstract class RescueUnit implements Trackable, Reportable {
+    -unitId: String
+    -fuelLevel: double
+    -maxFuelCapacity: double
+    -fuelConsumptionPerKm: double
+    -speedKmh: double
+    -capacity: int
+    -capacityType: CapacityType
+    -status: UnitStatus
+    -maintenanceStatus: boolean
+    -activeMission: Mission
+    +{abstract} deploy(zone: DisasterZone): void
+    +{abstract} canOperateInTerrain(terrain: TerrainType): boolean
+    +canOperateInWeather(weather: WeatherType): boolean
+    +calculateRoundTripFuel(distanceKm: double): double
+    +hasEnoughFuel(distanceKm: double): boolean
+  }
+
+  class BoatRescueUnit extends RescueUnit
+  class CardiacMedicalUnit extends RescueUnit
+  class AerialHelicopterUnit extends RescueUnit
+  class HeavySearchAndRescueUnit extends RescueUnit
+  class ReliefSupplyTruck extends RescueUnit
+  class ReconDroneUnit extends RescueUnit {
+    +performThermalScan(zone: DisasterZone): int
+  }
+}
+
+package com.sdrs.alerts {
+  abstract class AlertSource implements Reportable {
+    -alertId: String
+    -zoneId: String
+    -disasterType: DisasterType
+    -timestamp: String
+    -trappedCount: int
+    -injuredCount: int
+    -alertStatus: AlertStatus
+    -sourceType: AlertType
+    +{abstract} processAlert(): void
+  }
+
+  class TelemetryAlert extends AlertSource
+  class OfflineSMSAlert extends AlertSource
+  class CitizenSOSAlert extends AlertSource
+  class OfficerAlert extends AlertSource {
+    +validateAuthorization(): boolean
+  }
+}
+
+package com.sdrs.engine {
+  class OfflineAlertBuffer {
+    -offlineQueue: Queue<OfflineSMSAlert>
+    -seenPackets: Set<String>
+    +receiveRawSMS(rawSms: String, zones: Map): OfflineSMSAlert
+    +processBatch(batchSize: int, engine: VerificationEngine): List<OfflineSMSAlert>
+    +synchronizeWhenOnline(engine: VerificationEngine): List<OfflineSMSAlert>
+    +restoreState(pending: List, seenKeys: Set, online: boolean, processed: int): void
+  }
+
+  class VerificationEngine {
+    +verifyAlert(alert: AlertSource): AlertStatus
+    +verifyWithReconDrone(alert: AlertSource, zone: DisasterZone, reporter: ReporterProfile): AlertStatus
+    +rebuildConsensusVotes(): void
+  }
+
+  class DispatchCenter {
+    -zoneQueue: PriorityQueue<DisasterZone>
+    +refreshPriorityQueue(): void
+    +dispatchHighestPriorityZone(): Mission
+    +dispatchZone(zone: DisasterZone): Mission
+    +dispatchSupplyTruck(zone: DisasterZone, foodPacks: int, tents: int): Mission
+    +cancelMission(missionId: String, reason: String): void
+  }
+}
+
+package com.sdrs.service {
+  class HospitalRoutingService {
+    +rollbackAllocations(result: AllocationResult): void
+  }
+  class ShelterAllocationService {
+    +rollbackAllocations(result: ShelterResult): void
+  }
+  class InventoryService {
+    +rollbackMissionSupplies(food: int, med: int, tents: int, eq: int, key: String): void
+  }
+  class AdminAuthService {
+    +authenticate(username: String, password: char[]): AuthResult
+    +isLockedOut(): boolean
+  }
+}
+
+package com.sdrs.simulation {
+  class DisasterSimulator
+  class TimeController
+}
+
+package com.sdrs.io {
+  class DataLoader
+  class DataPersistence
+  class AuditReportExporter
+}
+
+package com.sdrs.ui {
+  class SDRSSwingApp implements UIContext, ThemeListener
+}
+
+package com.sdrs.ui.theme {
+  class ThemeManager
+  class UIConstants
+  class FontManager
+}
+
+package com.sdrs.ui.components {
+  class Sidebar
+  class HeaderPanel
+  class StatCard
+  class StatusBadge
+  class ModernButton
+  class ModernTable
+  class SearchField
+  class ProgressCard
+  class ChartPanel
+  class RoundedPanel
+  class VectorIcons
+}
+
+package com.sdrs.ui.panels {
+  interface UIContext
+  interface RefreshablePanel
+  class DashboardPanel
+  class ZonesPanel
+  class AlertsPanel
+  class VerificationPanel
+  class ReportersPanel
+  class FleetPanel
+  class DispatchPanel
+  class MissionsPanel
+  class HospitalsPanel
+  class SheltersPanel
+  class InventoryPanel
+  class OfflineSMSPanel
+  class SimulationPanel
+  class AuditPanel
+  class SettingsPanel
+}
+
+Mission --> DisasterZone
+Mission --> RescueUnit
+RescueUnit --> Mission
+DispatchCenter --> DisasterZone
+DispatchCenter --> RescueUnit
+DispatchCenter --> HospitalRoutingService
+DispatchCenter --> ShelterAllocationService
+DispatchCenter --> InventoryService
+VerificationEngine --> DisasterZone
+VerificationEngine --> ReporterProfile
+VerificationEngine --> ReconDroneUnit
+OfflineAlertBuffer --> OfflineSMSAlert
+OfflineAlertBuffer --> VerificationEngine
+HospitalRoutingService --> Hospital
+ShelterAllocationService --> ReliefShelter
+InventoryService --> BaseInventory
+DisasterSimulator --> VerificationEngine
+DisasterSimulator --> DispatchCenter
+DisasterSimulator --> TimeController
+SDRSSwingApp --> AdminAuthService
+SDRSSwingApp --> Sidebar
+SDRSSwingApp --> HeaderPanel
+SDRSSwingApp --> ThemeManager
+SDRSSwingApp --> RefreshablePanel
+@enduml

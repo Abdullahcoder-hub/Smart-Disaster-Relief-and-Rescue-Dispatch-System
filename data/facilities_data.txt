@@ -1,0 +1,12 @@
+# HOSPITAL|id|name|loc|dist|genTot|genAvail|trTot|trAvail|icuTot|icuAvail
+# SHELTER|id|name|loc|dist|totalCap|occupiedCap
+HOSPITAL|HOSP-01|City Central Hospital|Downtown|6.5|80|0|25|0|15|0
+HOSPITAL|HOSP-02|Metro Trauma Center|North Sector|14.0|60|0|35|0|20|0
+HOSPITAL|HOSP-03|Harbor General Clinic|East Coast|18.0|50|0|10|0|8|6
+HOSPITAL|CITY|City Hospita;|Islamabad|6.0|500|0|200|15|1000|400
+HOSPITAL|CITY1|City Hospital|Islamabad|5.0|5000|4812|2000|2000|10000|10000
+SHELTER|SHL-01|Stadium Relief Camp|Central Park|7.0|120|120
+SHELTER|SHL-02|North Community Hall|North Sector|13.5|80|80
+SHELTER|SHL-03|Highland School Shelter|West Hills|20.0|100|100
+SHELTER|10|Al Khidmat|Mall Road|10.0|1000|147
+SHELTER|FAROOQ|Farooq hospital|Lahore|10.0|10000|8545
